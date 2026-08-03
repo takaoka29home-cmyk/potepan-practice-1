@@ -1,0 +1,73 @@
+body{
+    font-family: sans-serif;
+}
+
+
+
+
+.sumo{
+    background-image:
+linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url(https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG_LCVnQVQsAu8jwEzenQW6uZRXQgn1aMpBgyvyfqvZgMCSRG5tWo7NIRnwpgg8QqdRO4SjwjkV_-Lf-5UguJnnAso9Ms4I4dNknaEog590G-IIH4Xk91Wb0EF1JUqe16J36dZfzdWuR5tMl7cTd1cXx0w3mFWHy-_7DzuqTTSgLW46bmpj2vGC1h24oR5VRXneuGu-YKVbfPkxDLOX_9NtRX3YbT_ENIOrbkMxXBEgJI/visual.jpg?errorImage=false);
+background-size: cover;
+background-position: center;
+color: white;
+height: 400px;
+font-size: 48px;
+font-weight: 700;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+.neko{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #fff;
+}
+.logo{
+    font-weight: bold;
+    font-size: 20px;
+}
+/*ナビゲーションメニュー（.inu)*/
+.inu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    font-size: 16px;
+}
+.inu a{
+text-decoration: none;
+color:#333;
+white-space:nowrap;
+}
+
+/*ボタンの調整*/
+button{
+background-color: white;
+color:blueviolet;
+font-weight: 700;
+border: 1px solid blueviolet;
+border-radius: 999px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+padding: 10px 24px;
+cursor: pointer;
+}
+
+
+.btn2{
+display: inline-block;
+ background-color: #fba722;
+ color: white;
+ padding:10px 20px;
+ border-radius: 8px;
+ transition: background-color 0.2s;
+
+}
+
+.btn2:hover{
+    background-color: #f77e14;
+}
